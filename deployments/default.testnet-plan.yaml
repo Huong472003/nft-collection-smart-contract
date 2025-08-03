@@ -1,0 +1,25 @@
+---
+id: 0
+name: Testnet deployment
+network: testnet
+stacks-node: "https://api.testnet.hiro.so"
+bitcoin-node: "http://blockstack:blockstacksystem@bitcoind.testnet.stacks.co:18332"
+plan:
+  batches:
+    - id: 0
+      transactions:
+        - contract-publish:
+            contract-name: nft-trait
+            expected-sender: ST26A3RQ7RW7XVQ0YM2YW3S14F2025TDQ41W3HXVN
+            cost: 3720
+            path: contracts/traits/nft-trait.clar
+            anchor-block-only: true
+            clarity-version: 1
+        - contract-publish:
+            contract-name: nft-collection
+            expected-sender: ST26A3RQ7RW7XVQ0YM2YW3S14F2025TDQ41W3HXVN
+            cost: 10510
+            path: contracts/nft-collection.clar
+            anchor-block-only: true
+            clarity-version: 1
+      epoch: "2.05"

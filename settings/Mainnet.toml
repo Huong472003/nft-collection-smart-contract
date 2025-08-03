@@ -1,0 +1,7 @@
+[network]
+name = "mainnet"
+stacks_node_rpc_address = "https://api.hiro.so"
+deployment_fee_rate = 10
+
+[accounts.deployer]
+mnemonic = "stick spell must foster juice very arrive heart pair unfair action side sauce stone cash dismiss future coach guess social lock duck excite fine"
